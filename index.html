@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reino de Mirkwood</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #101a16;
+      color: #e8e0ce;
+      font-family: Georgia, serif;
+    }
+
+    header {
+      background: #17251d;
+      border-bottom: 1px solid #a98b50;
+      padding: 22px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #d8b66a;
+      font-size: 30px;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      color: #b8c5b6;
+      margin-top: 8px;
+      font-style: italic;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      padding: 16px;
+      background: #0b120f;
+    }
+
+    nav a {
+      color: #d8b66a;
+      text-decoration: none;
+    }
+
+    .hero {
+      min-height: 390px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 35px 20px;
+      background:
+        linear-gradient(#0b120fcc, #0b120fee);
+    }
+
+    .hero h2 {
+      color: #e0c17b;
+      font-size: 38px;
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      max-width: 650px;
+      line-height: 1.8;
+      color: #c6d0c3;
+    }
+
+    .hero strong {
+      color: #d8b66a;
+      display: block;
+      margin-top: 25px;
+      font-size: 20px;
+      font-style: italic;
+    }
+
+    section {
+      padding: 45px 20px;
+      max-width: 950px;
+      margin: auto;
+    }
+
+    section h2 {
+      color: #d8b66a;
+      text-align: center;
+      margin-bottom: 25px;
+      font-size: 28px;
+    }
+
+    .card {
+      background: #19271f;
+      border: 1px solid #665638;
+      border-radius: 8px;
+      padding: 22px;
+      margin-bottom: 16px;
+    }
+
+    .card h3 {
+      color: #d8b66a;
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      line-height: 1.7;
+      color: #c8d0c5;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 24px;
+      border: 1px solid #d8b66a;
+      border-radius: 5px;
+      color: #d8b66a;
+      text-decoration: none;
+    }
+
+    .button:hover {
+      background: #d8b66a;
+      color: #101a16;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #0b120f;
+      color: #9da99c;
+      border-top: 1px solid #665638;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>REINO DE MIRKWOOD</h1>
+    <p>O Reino da Floresta das Trevas</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#reino">O Reino</a>
+    <a href="#casas">Casas</a>
+    <a href="#leis">Leis</a>
+    <a href="#membros">Membros</a>
+  </nav>
+
+  <div class="hero" id="inicio">
+    <h2>Bem-vindo a Mirkwood</h2>
+    <p>
+      Entre as antigas árvores e os caminhos ocultos da floresta,
+      ergue-se um reino de tradição, honra e prosperidade.
+      Aqui, cada súdito possui seu lugar e cada juramento
+      fortalece as raízes de nossa coroa.
+    </p>
+    <strong>“Raiz firme, copa aberta.”</strong>
+  </div>
+
+  <section id="reino">
+    <h2>O Reino</h2>
+    <div class="card">
+      <h3>Uma coroa, muitas raízes</h3>
+      <p>
+        Mirkwood é um reino guiado pela lealdade à coroa,
+        pelo respeito às tradições e pela união de seu povo.
+        Sua força nasce da floresta, de suas casas e daqueles
+        que trabalham para preservar seu futuro.
+      </p>
+    </div>
+  </section>
+
+  <section id="casas">
+    <h2>A Casa Real</h2>
+    <div class="card">
+      <h3>Rei Lyonael Eryndor</h3>
+      <p>Soberano de Mirkwood e guardião de seu destino.</p>
+    </div>
+    <div class="card">
+      <h3>Rainha Allara Ellethrin</h3>
+      <p>Consorte real e parte da linhagem da coroa.</p>
+    </div>
+    <div class="card">
+      <h3>Príncipe Elarion Eryndor</h3>
+      <p>Herdeiro da casa real de Mirkwood.</p>
+    </div>
+  </section>
+
+  <section id="leis">
+    <h2>Leis do Reino</h2>
+    <div class="card">
+      <h3>Dever e lealdade</h3>
+      <p>
+        Todo membro deve respeitar a coroa, as autoridades
+        do reino e as normas estabelecidas para a convivência.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Respeito entre súditos</h3>
+      <p>
+        A honra de Mirkwood depende da conduta de seu povo.
+        Ofensas, desordem e abuso de autoridade não devem
+        ser tratados como atitudes aceitáveis.
+      </p>
+    </div>
+    <div class="card">
+      <h3>Proteção do reino</h3>
+      <p>
+        Os membros devem preservar a segurança, a união
+        e a reputação de Mirkwood.
+      </p>
+    </div>
+  </section>
+
+  <section id="membros">
+    <h2>Faça parte de Mirkwood</h2>
+    <div class="card">
+      <h3>Registro de membros</h3>
+      <p>
+        Os novos integrantes poderão registrar sua entrada
+        e conhecer as responsabilidades de um súdito do reino.
+      </p>
+      <a class="button"
+         href="https://discord.com"
+         target="_blank">
+        Entrar no Discord
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    Reino de Mirkwood · Todos os direitos reservados
+  </footer>
+
+</body>
+</html>
